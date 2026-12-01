@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" fill="none">
+  <path d="M32 3.5 57 17.75v28.5L32 60.5 7 46.25v-28.5L32 3.5Z" fill="url(#brand-mark-fill)" stroke="#C99A4E" stroke-width="1.5"/>
+  <path d="M15 23.5 32 13l17 10.5M18 27v18m9-12v12m10-12v12m9-18v18" stroke="#C99A4E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M43 28H27.5c-3.1 0-5.5 2.1-5.5 4.8 0 2.3 1.8 3.8 5.2 4.4l9.6 1.6c3.2.5 5.2 2 5.2 4.4 0 2.8-2.4 4.8-5.6 4.8H21" stroke="#F8F7F4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="8" r="1.7" fill="#F8F7F4"/>
+  <defs>
+    <linearGradient id="brand-mark-fill" x1="10" y1="8" x2="53" y2="59" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C99A4E" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#121417"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.openqodex/reviews/
+.openqodex/graph/
+.openqodex/latest.json
+.openqodex/latest-scan.json
+.openqodex/latest-all.json
+.openqodex/last-report.json

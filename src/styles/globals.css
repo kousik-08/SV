@@ -1,0 +1,199 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   Global CSS - SV Dynamic Constro
+   ============================================ */
+
+/* CSS Variables */
+:root {
+  --charcoal: #121417;
+  --gold: #C99A4E;
+  --slate: #2A2E35;
+  --offwhite: #F8F7F4;
+  scroll-behavior: smooth;
+}
+
+/* Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  background-color: var(--charcoal);
+  color: var(--offwhite);
+  margin: 0;
+  overflow-x: hidden;
+  min-width: 320px;
+  background-image:
+    radial-gradient(ellipse at 15% 15%, rgb(201 154 78 / 7%), transparent 34rem),
+    radial-gradient(ellipse at 88% 55%, rgb(84 103 124 / 10%), transparent 38rem);
+}
+
+.app-shell {
+  overflow-x: clip;
+}
+
+::selection {
+  color: var(--charcoal);
+  background: var(--gold);
+}
+
+/* Background patterns or gradients can be added here */
+
+/* Link Styles */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+a:hover {
+  color: var(--gold);
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+/* Button Styles */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--gold);
+  color: var(--charcoal);
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--offwhite);
+  border: 2px solid var(--gold);
+}
+
+.btn-secondary:hover {
+  background: var(--gold);
+  color: var(--charcoal);
+}
+
+/* Section Padding */
+.section {
+  padding: 80px 0;
+}
+
+/* Container */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Animations */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in {
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+}
+
+.glass-panel {
+  border: 1px solid rgb(255 255 255 / 12%);
+  background: linear-gradient(145deg, rgb(255 255 255 / 9%), rgb(255 255 255 / 3%));
+  box-shadow: 0 24px 70px rgb(0 0 0 / 24%);
+  backdrop-filter: blur(18px);
+}
+
+.gold-rule {
+  height: 2px;
+  width: 4rem;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  transform-origin: left;
+}
+
+.depth-card {
+  will-change: transform;
+  transition: box-shadow 350ms ease, border-color 350ms ease;
+}
+
+.depth-card:hover {
+  border-color: rgb(201 154 78 / 42%);
+  box-shadow: 0 28px 60px rgb(0 0 0 / 22%), 0 0 30px rgb(201 154 78 / 10%);
+}
+
+.hero-image {
+  background-position: center;
+  background-size: cover;
+  will-change: transform;
+}
+
+.hero-copy h2 {
+  text-shadow: 0 8px 36px rgb(0 0 0 / 42%);
+}
+
+.motion-link {
+  transition: transform 250ms ease, box-shadow 250ms ease, background-color 250ms ease;
+}
+
+.motion-link:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgb(201 154 78 / 24%);
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+
+  .fade-in-up,
+  .fade-in,
+  .motion-link,
+  .depth-card {
+    transition: none;
+  }
+
+  .fade-in-up.visible,
+  .fade-in.visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .depth-card {
+    will-change: auto;
+  }
+}
